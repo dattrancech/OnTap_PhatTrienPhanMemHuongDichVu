@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<DanhSachDonHang xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="OnTapBai4.xsd">
+    
+    <DonHang>
+        <MaDon>K24DTCN586</MaDon>
+        <NgayDat>2026-12-23</NgayDat>
+        <TenKhachHang>Trần Danh Đạt</TenKhachHang>
+        <TongTien>100000.0</TongTien>
+        <TrangThai>Chờ xử lý</TrangThai>
+    </DonHang>
+    
+</DanhSachDonHang>
+
+

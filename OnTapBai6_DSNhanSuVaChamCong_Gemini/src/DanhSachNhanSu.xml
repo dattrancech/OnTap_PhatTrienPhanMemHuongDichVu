@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+
+<DanhSachNhanSu xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:noNamespaceSchemaLocation="DanhSachNhanSu.xsd">
+    <NhanVien>
+        <MaNV>NV0001</MaNV>
+        <HoTen>Tran Danh Dat</HoTen>
+        <Email>dattd_NV0001@gmail.com</Email>
+        <NgayVaoLam>2026-12-23</NgayVaoLam>
+        <LuongCoBan>10000000</LuongCoBan>
+        <TrangThaiLamViec>DangLam</TrangThaiLamViec>
+    </NhanVien>
+    
+    <NhanVien>
+        <MaNV>NV0002</MaNV>
+        <HoTen>Nguyen Thi My Linh</HoTen>
+        <Email>linhntm_NV0002@gmail.com</Email>
+        <NgayVaoLam>2026-12-23</NgayVaoLam>
+        <LuongCoBan>15000000</LuongCoBan>
+        <TrangThaiLamViec>NghiPhep</TrangThaiLamViec>
+    </NhanVien>
+</DanhSachNhanSu>
+

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+
+
+<DanhSachSinhVien xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="OnTapBai1.xsd">
+    
+    <SinhVien>
+        <MaSV>K24DTCN1</MaSV>
+        <HoTen>Nguyễn Văn Anh</HoTen>
+        <GioiTinh>Nam</GioiTinh>
+        <NgaySinh>2003-05-10</NgaySinh>
+        <DiemTB>8.5</DiemTB>
+        <Lop>D24TXCN15-K</Lop>
+    </SinhVien>
+    
+    <SinhVien>
+        <MaSV>K24DTCN2</MaSV>
+        <HoTen>Trần Thị Bình</HoTen>
+        <GioiTinh>Nữ</GioiTinh>
+        <NgaySinh>2003-08-21</NgaySinh>
+        <DiemTB>9.0</DiemTB>
+        <Lop>D24TXCN15-K</Lop>
+    </SinhVien>
+    
+</DanhSachSinhVien>
+
+

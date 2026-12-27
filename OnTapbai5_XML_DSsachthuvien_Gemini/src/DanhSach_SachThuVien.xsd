@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema version="1.0"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+    <xs:element name="DanhSachSachThuVien">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Sach" minOccurs="1" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="MaSach" type="MaSachType"></xs:element>
+                            <xs:element name="TieuDe" type="xs:string"></xs:element>
+                            <xs:element name="NamXuatBan" type="NamXuatBanType"></xs:element>
+                            <xs:element name="TheLoai" type="TheLoaiType"></xs:element>
+                            <xs:element name="GiaBan" type="GiaBanType"></xs:element>
+                            <xs:element name="ConHang" type="xs:boolean"></xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="MaSachType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="ISBN-\d{4}"></xs:pattern>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="NamXuatBanType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="1900"></xs:minInclusive>
+            <xs:maxExclusive value="2026"></xs:maxExclusive>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="TheLoaiType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value = "GiaoTrinh"></xs:enumeration>
+            <xs:enumeration value = "VanHoc"></xs:enumeration>
+            <xs:enumeration value = "CongNghe"></xs:enumeration>
+            <xs:enumeration value = "KyNang"></xs:enumeration>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="GiaBanType">
+        <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0"></xs:minExclusive>
+        </xs:restriction>
+    </xs:simpleType>
+    
+</xs:schema>

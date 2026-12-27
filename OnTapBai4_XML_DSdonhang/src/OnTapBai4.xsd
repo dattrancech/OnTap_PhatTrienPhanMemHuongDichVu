@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema version="1.0"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+    <xs:element name="DanhSachDonHang">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name = "DonHang" maxOccurs="unbounded" minOccurs="1">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="MaDon" type="xs:string">></xs:element>
+                            <xs:element name="NgayDat" type="xs:date">></xs:element>
+                            <xs:element name="TenKhachHang" type="xs:string">></xs:element>
+                            <xs:element name="TongTien" type="TongTienType">></xs:element>
+                            <xs:element name="TrangThai" type="TrangThaiType">></xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="TongTien">
+        <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0"></xs:minExclusive>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="TrangThai">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Chờ xử lý"></xs:enumeration>
+            <xs:enumeration value="Đã giao"></xs:enumeration>
+            <xs:enumeration value="Hủy"></xs:enumeration>
+        </xs:restriction>
+    </xs:simpleType>
+    
+</xs:schema>

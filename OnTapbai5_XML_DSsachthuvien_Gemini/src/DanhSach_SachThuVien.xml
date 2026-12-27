@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<DanhSachSachThuVien xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="DanhSach_SachThuVien.xsd">
+
+    <Sach>
+        <MaSach>ISBN-1024</MaSach>
+        <TieuDe>Kiến trúc và thiết kế phần mềm</TieuDe>
+        <NamXuatBan>2024</NamXuatBan>
+        <TheLoai>GiaoTrinh</TheLoai>
+        <GiaBan>125000</GiaBan>
+        <ConHang>true</ConHang>
+    </Sach>
+    <Sach>
+        <MaSach>ISBN-1025</MaSach>
+        <TieuDe>Tam Quốc Diễn Nghĩa</TieuDe>
+        <NamXuatBan>2024</NamXuatBan>
+        <TheLoai>VanHoc</TheLoai>
+        <GiaBan>300000</GiaBan>
+        <ConHang>true</ConHang>
+    </Sach>
+    
+</DanhSachSachThuVien>
+

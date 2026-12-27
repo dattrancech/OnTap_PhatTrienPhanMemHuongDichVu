@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XmlSchema.xsd to edit this template
+-->
+
+<xs:schema version="1.0"
+           xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+    <xs:element name="DanhSachNhanSu">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="NhanVien" minOccurs="1" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="MaNV" type="MaNVType"></xs:element>
+                            <xs:element name="HoTen" type="HoTenType"></xs:element>
+                            <xs:element name="Email" type="EmailType"></xs:element>
+                            <xs:element name="NgayVaoLam" type="xs:date"></xs:element>
+                            <xs:element name="LuongCoBan" type="LuongCoBanType"></xs:element>
+                            <xs:element name="TrangThaiLamViec" type="TrangThaiLamViecType"></xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="MaNVType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="NV\d{4}"></xs:pattern>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="HoTenType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="2"></xs:minLength>
+            <xs:maxLength value="80"></xs:maxLength>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="EmailType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[^@\s]+@[^@\s]+\.[^@\s]+"></xs:pattern>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="LuongCoBanType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="5000000"></xs:minInclusive>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="TrangThaiLamViecType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="DangLam"></xs:enumeration>
+            <xs:enumeration value="NghiPhep"></xs:enumeration>
+            <xs:enumeration value="NghiViec"></xs:enumeration>
+        </xs:restriction>
+    </xs:simpleType>
+    
+</xs:schema>

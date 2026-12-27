@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DangKyHocPhanData xmlns="http://example.edu.vn/dkhp"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://example.edu.vn/dkhp DangKyHocPhan.xsd">
+    <danhSachLop>
+        <maLop>LHP01</maLop>
+        <tenMon>Kien truc va tich hop he thong</tenMon>
+        <tinChi>3</tinChi>
+        <siSoToiDa>60</siSoToiDa>
+        <daDangKy>45</daDangKy>
+    </danhSachLop>
+    <danhSachLop>
+        <maLop>LHP02</maLop>
+        <tenMon>Lap trinh mang</tenMon>
+        <tinChi>3</tinChi>
+        <siSoToiDa>50</siSoToiDa>
+        <daDangKy>50</daDangKy>
+    </danhSachLop>
+    <thongBao>
+        <maSinhVien>SV001</maSinhVien>
+        <maLop>LHP01</maLop>
+        <trangThai>DA_DANG_KY</trangThai>
+        <noiDung>Dang ky thanh cong lop LHP01</noiDung>
+        <thoiGian>2026-12-26T22:00:00+07:00</thoiGian>
+    </thongBao>
+</DangKyHocPhanData>

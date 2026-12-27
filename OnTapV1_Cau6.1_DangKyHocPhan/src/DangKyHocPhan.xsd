@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.edu.vn/dkhp"
+           xmlns:tns="http://example.edu.vn/dkhp"
+           elementFormDefault="qualified">
+
+    <xs:simpleType name="TrangThaiType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="DA_DANG_KY"/>
+            <xs:enumeration value="DA_HUY"/>
+            <xs:enumeration value="THAT_BAI"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:complexType name="LopHocPhanType">
+        <xs:sequence>
+            <xs:element name="maLop" type="xs:string"/>
+            <xs:element name="tenMon" type="xs:string"/>
+            <xs:element name="tinChi" type="xs:int"/>
+            <xs:element name="siSoToiDa" type="xs:int"/>
+            <xs:element name="daDangKy" type="xs:int"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="ThongBaoType">
+        <xs:sequence>
+            <xs:element name="maSinhVien" type="xs:string"/>
+            <xs:element name="maLop" type="xs:string"/>
+            <xs:element name="trangThai" type="tns:TrangThaiType"/>
+            <xs:element name="noiDung" type="xs:string"/>
+            <xs:element name="thoiGian" type="xs:dateTime"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="DangKyHocPhanData">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="danhSachLop" type="tns:LopHocPhanType" minOccurs="0" maxOccurs="unbounded"/>
+                <xs:element name="thongBao" type="tns:ThongBaoType" minOccurs="0"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
